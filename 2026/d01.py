@@ -10,11 +10,8 @@ def main():
     with open(argv[1]) as f:
         ids = Counter([int(x) for x in f.readlines()])
 
-    most = ids.most_common(3)
-    most = prod([x[0] for x in most])
-
-    least = ids.most_common()[:-4:-1]
-    least = prod([x[0] for x in least])
+    most = prod([x[0] for x in ids.most_common(3)])
+    least = prod([x[0] for x in ids.most_common()[:-4:-1]])
 
     print(f'Day 1: {most}\nDay 2: {least}')
 
