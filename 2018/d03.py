@@ -2,7 +2,6 @@
 AoC 2018 Day 3 Parts 1 & 2
 '''
 
-from math import prod
 from sys import argv
 
 fabric = [[0 for x in range(1000)] for x in range(1000)]
